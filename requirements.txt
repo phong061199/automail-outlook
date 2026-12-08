@@ -1,0 +1,7 @@
+customtkinter
+pywin32
+pyinstaller
+pandas
+openpyxl
+tkinterweb
+pillow
